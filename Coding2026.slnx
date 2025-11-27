@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Coding2026/Coding2026.vcxproj" Id="8cb76899-5798-4b58-b1b4-ef8e4c269f92" />
+</Solution>

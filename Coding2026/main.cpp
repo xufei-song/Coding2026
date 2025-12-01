@@ -34,7 +34,11 @@ int main() {
 	LOG("---------------start of this program------------");
 
 	Solution solution;
-	auto ret = solution.countPalindromicSubsequence("bbcbaba");
+
+	vector<int> input1 = {1,2,3};
+	vector<int> input2 = { 4,5,1 };
+
+	auto ret = solution.knapsack(4,input1, input2);
 
 	LOG("Result: ", ret);
 

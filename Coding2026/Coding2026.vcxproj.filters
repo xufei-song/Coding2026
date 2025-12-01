@@ -32,5 +32,26 @@
     <ClCompile Include="LT1930.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="LT912.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MColoringProblem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="WaveArray.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="kLargest.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="BinarySearch.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MergeSort.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="KnapsackProblem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

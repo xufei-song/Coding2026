@@ -6,6 +6,8 @@
 #include <unordered_map>
 #include <vector>
 #include <unordered_set>
+#include <queue>
+#include <set>
 
 // Simple logging utility
 class Logger

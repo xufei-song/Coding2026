@@ -186,9 +186,16 @@
     <ClInclude Include="JobQueue.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="BinarySearch.cpp" />
+    <ClCompile Include="kLargest.cpp" />
+    <ClCompile Include="KnapsackProblem.cpp" />
     <ClCompile Include="LT1930.cpp" />
+    <ClCompile Include="LT912.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="MColoringProblem.cpp" />
+    <ClCompile Include="MergeSort.cpp" />
     <ClCompile Include="Solution.h" />
+    <ClCompile Include="WaveArray.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
